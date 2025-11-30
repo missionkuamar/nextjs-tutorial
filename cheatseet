@@ -1,0 +1,10 @@
+ npm i  prisma
+
+
+ npx prisma init --datasource-provider sqlite
+ npx prisma migrate dev --name added snippet model
+
+ npx prisma generate
+npx prisma migrate dev --name init
+rmdir /s /q .next
+
